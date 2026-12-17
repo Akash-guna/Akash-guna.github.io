@@ -1,0 +1,136 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+#
+# This one file is the source for BOTH your resume PDF and your website.
+# Edit it, push, and GitHub Actions rebuilds resume.pdf and the site.
+# Format: RenderCV (https://docs.rendercv.com). Markdown works in any text field.
+#
+# Lines marked "TODO" are guesses or gaps. Check them before merging.
+cv:
+  name: Akash Guna Royar Thangavelu
+  headline: MS in Computer Science, NYU Courant. Research in world models, efficient deep learning and explainable AI.
+  location: New York, NY
+  # TODO: add your email if you want it on the public site and the PDF.
+  # email: you@example.com
+  website: https://akash-guna.github.io
+  social_networks:
+    - network: LinkedIn
+      username: akash-guna-r-t
+    - network: GitHub
+      username: Akash-guna
+  sections:
+    education:
+      - institution: New York University, Courant Institute
+        area: Computer Science
+        degree: MS
+        # TODO: start month inferred from your Dec 2024 GSAS application.
+        start_date: 2025-09
+        end_date: 2027-05
+        location: New York, NY
+      - institution: Amrita Vishwa Vidyapeetham
+        area: Computer Science and Engineering
+        degree: BTech
+        start_date: 2019-07
+        end_date: 2023-06
+        location: Coimbatore, India
+        highlights:
+          - 'CGPA: 8.47/10'
+    experience:
+      # TODO: add anything since 2024 (for example your summer 2026 internship).
+      - company: Nyun AI
+        position: Research Engineer II
+        start_date: 2023-07
+        # TODO: end month inferred from the 3-month notice period you mentioned in Aug 2024.
+        end_date: 2024-11
+        location: Bangalore, India
+        highlights:
+          - Built Nyuntam Vision, an open-source library for compressing vision networks for classification, detection, segmentation and pose estimation.
+          - Cut the memory needed to train Transformers on large images by 4x by parallelizing patch-gd, a patch-wise gradient descent algorithm.
+      - company: UiT The Arctic University of Norway
+        position: Research Intern
+        start_date: 2023-01
+        end_date: 2023-07
+        location: Tromsø, Norway
+        highlights:
+          - Grew small networks at optimal points in parameter space, with Dr. Deepak Gupta and Dr. Dilip Prasad.
+          - Grown DeiT-S used up to 10% fewer parameters with a 2% accuracy gain on ImageNet-100 (ICLR 2024 Tiny Papers).
+      - company: Amrita Vishwa Vidyapeetham
+        position: Undergraduate Researcher
+        start_date: 2020-07
+        end_date: 2023-07
+        location: Coimbatore, India
+        highlights:
+          - Computer vision and explainable AI research with Dr. Sikha O. K. and Dr. Raul Benitez (UPC Barcelona).
+          - Papers in Knowledge-Based Systems and CVPR Workshops 2023, and a Best Paper Award at ICICC 2022.
+    publications:
+      # The weekly "Update papers" action adds new papers here as a pull request.
+      - title: 'Simulated Imagination to Real-world Decisions: World Models for Robot Navigation'
+        authors:
+          # TODO: add your co-authors in order.
+          - '*Akash Guna R. T.*'
+        journal: Sim2Real2Field Workshop, CoRL 2026
+        date: 2026-11
+      - title: Interpreting CNN Predictions using Conditional Generative Adversarial Networks
+        authors:
+          - '*Akash Guna R. T.*'
+          - O. K. Sikha
+          - Raul Benitez
+        doi: 10.1016/j.knosys.2024.112340
+        journal: Knowledge-Based Systems
+        date: '2024'
+      - title: 'Beyond Uniform Scaling: Exploring Depth Heterogeneity in Neural Architectures'
+        authors:
+          - '*Akash Guna R. T.*'
+          - Arnav Chavan
+          - Deepak Gupta
+        url: https://openreview.net/forum?id=mURVIdmojf
+        journal: ICLR 2024 Tiny Papers Track (Present paper)
+        date: 2024-05
+      - title: Ante-Hoc Generation of Task-Agnostic Interpretation Maps
+        authors:
+          - '*Akash Guna R. T.*'
+          - Raul Benitez
+          - O. K. Sikha
+        url: https://openaccess.thecvf.com/content/CVPR2023W/XAI4CV/html/T._Ante-Hoc_Generation_of_Task-Agnostic_Interpretation_Maps_CVPRW_2023_paper.html
+        journal: Explainable AI for Computer Vision Workshop, CVPR 2023
+        date: 2023-06
+      - title: Content-Based Image Retrieval Using Deep Features and Hamming Distance
+        authors:
+          - '*Akash Guna R. T.*'
+          - O. K. Sikha
+        doi: 10.1007/978-3-031-20541-5_7
+        journal: Smart Computer Vision, Springer
+        date: '2023'
+      - title: 'U-Net Xception: A Two-Stage Segmentation-Classification Model for COVID Detection from Lung CT Scan Images'
+        authors:
+          - '*Akash Guna R. T.*'
+          - K. Rahul
+          - O. K. Sikha
+        journal: ICICC 2022, Springer (Best Paper Award)
+        date: '2022'
+    projects:
+      - name: '[NextLoRA: Post Hoc Next-Latent Prediction](https://github.com/Akash-guna/NextLORA)'
+        date: '2026'
+        summary: Retrofits NextLat's latent dynamics model onto a pretrained 1.7B Llama through LoRA; 31% more drafted tokens accepted per verification pass in self-speculative decoding.
+      - name: '[FieldJEPA](https://github.com/Akash-guna/FieldJEPA)'
+        date: '2026'
+        summary: Video JEPA that predicts latents of masked physical fields, for better physical parameter estimation on active matter simulations.
+      - name: '[Depth-heterogeneous scaling](https://github.com/Akash-guna/GrowingNN)'
+        date: '2024'
+        summary: Official code for the ICLR 2024 Tiny Paper on growing Transformers with second-order loss-landscape information.
+    service:
+      - bullet: 'Reviewer: BMVC 2024, ExCV Workshop at ECCV 2024, ICLR 2025'
+    awards:
+      - bullet: Best Paper Award, ICICC 2022, for U-Net Xception two-stage COVID detection
+      - bullet: 3rd place, Smart City Hackathon 2021 (Honeywell and BCIC)
+      - bullet: 2nd place, Anokha Math Maneuver Algorithms Contest 2020, Amrita Vishwa Vidyapeetham
+    skills:
+      - label: Languages
+        details: Python, C, C++, Java, JavaScript, SQL
+      - label: ML
+        details: PyTorch, TensorFlow, scikit-learn, OpenCV, TensorRT
+      - label: Tools
+        details: GCP, Docker, Flask
+design:
+  theme: classic
+  page:
+    size: us-letter

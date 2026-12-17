@@ -1,0 +1,25 @@
+# Settings for the weekly "Update papers" action (scripts/update_papers.py).
+#
+# It looks you up on Semantic Scholar and arXiv, and opens a pull request that
+# adds any paper whose title isn't already in cv.yaml. Nothing is added until
+# you merge that pull request.
+
+# Your Semantic Scholar author IDs (the number in semanticscholar.org/author/<name>/<id>).
+# Leave empty to find them by name: any author profile that already lists one
+# of the papers in cv.yaml counts as yours.
+semantic_scholar_author_ids: []
+
+# Names to search for, and to bold as you in the author list.
+name_variants:
+  - Akash Guna R. T.
+  - Akash Guna R T
+  - R. T. Akash Guna
+  - Akash Guna RT
+  - Akash Guna Royar Thangavelu
+
+# Exactly how your name should appear (bolded) in cv.yaml.
+display_name: '*Akash Guna R. T.*'
+
+# Papers the action found that aren't yours, or that you don't want listed.
+# Put the title here and it will never be proposed again.
+ignore_titles: []
