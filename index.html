@@ -87,11 +87,11 @@
       <article class="paper highlighted">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-wm_nav" aria-label="Expand figure: Simulated Imagination to Real-World Decisions: World Models for Robot Navigation">
-            <video autoplay muted loop playsinline width="160" height="160" poster="images/nav_spot.jpg" src="images/nav_spot.mp4"></video>
+            <video autoplay muted loop playsinline width="160" height="160" poster="images/nav_run.jpg" src="images/nav_run.mp4"></video>
           </button>
           <div class="zoom" id="fig-wm_nav">
-            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="1102" data-poster="images/nav_drive_full.jpg" src="images/nav_drive_full.mp4"></video></div>
-            <figcaption>The world model turns camera and odometry into a latent state, imagines where candidate actions lead, and picks the path that best reaches the waypoint. A classical MPPI controller then drives it. The recorded run comes from the <a href="https://arplaboratory.github.io/WMPlanners/">project page</a> (recolored, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), and all videos are sped up.</figcaption>
+            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="1102" data-poster="images/nav_compare_full.jpg" src="images/nav_compare_full.mp4"></video></div>
+            <figcaption>The world model turns camera and odometry into a latent state, imagines where candidate actions lead, and picks the path that best reaches the waypoint. A classical MPPI controller then drives it. A* still supplies a path more often, 97% of the time against 55%. The recorded runs are from the <a href="https://arplaboratory.github.io/WMPlanners/">project page</a> (recolored and sped up, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</figcaption>
           </div>
         </figure>
         <div class="paper-info">
@@ -99,7 +99,7 @@
           <div class="paper-authors"><span class="author">Long Quang</span>, <strong>Akash Guna R. T.</strong>, <span class="author">Athul Radhakrishnan</span>, <span class="author">Deepanshu Mody</span>, <span class="author">Bradley Woosley</span>, <span class="author">Kiana Bronder</span>, <span class="author">Benjamin Dossett</span>, <span class="author">Carlos Nieto</span>, <span class="author">Giuseppe Loianno</span></div>
           <div class="paper-venue"><a href="https://sim2real2field-corl26.github.io/">Sim-to-Real-to-Field Workshop</a>, <em>CoRL</em>, 2026 (non-archival)</div>
           <div class="paper-links"><a href="https://arplaboratory.github.io/WMPlanners/">project page</a> / <a href="https://www.alphaxiv.org/abs/2611.world-models-robot-navigation">paper</a> / <a href="https://github.com/arplaboratory/WMPlanners">code</a></div>
-          <p class="paper-desc">A world model trained in simulation plans mid-range paths for a physical robot zero-shot, while a classical MPPI controller handles the short range. At a controlled site, its trajectory error is 28% lower than for A*, but the advantage does not carry over to the field.</p>
+          <p class="paper-desc">A world model trained in simulation plans mid-range paths for a ground robot zero-shot, while a classical MPPI controller handles the short range. At a controlled site, its trajectory error is 28% lower than for A*, but the advantage does not carry over to the field.</p>
         </div>
       </article>
       <article class="paper">
