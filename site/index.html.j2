@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ cv.name }}</title>
+  {% if cv.headline %}<meta name="description" content="{{ cv.headline }}">{% endif %}
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>{{ cv.name }}</h1>
+    {% if cv.headline %}<p class="headline">{{ cv.headline | md }}</p>{% endif %}
+    <nav class="links">
+      {% if has_pdf %}<a href="resume.pdf">Resume (PDF)</a>{% endif %}
+      {% if cv.email %}<a href="mailto:{{ cv.email }}">Email</a>{% endif %}
+      {% for s in socials %}<a href="{{ s.url }}">{{ s.label }}</a>{% endfor %}
+    </nav>
+  </header>
+
+  {% if sections.publications %}
+  <section>
+    <h2>Publications</h2>
+    <ol class="pubs">
+    {% for p in sections.publications %}
+      <li>
+        {% set link = pub_link(p) %}
+        <span class="title">{% if link %}<a href="{{ link }}">{{ p.title | md }}</a>{% else %}{{ p.title | md }}{% endif %}</span>
+        <span class="authors">{% for a in p.authors %}{{ a | md }}{% if not loop.last %}, {% endif %}{% endfor %}</span>
+        <span class="venue">{{ p.journal | md }}{% if p.date %}, {{ fmt_date(p.date) }}{% endif %}</span>
+      </li>
+    {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  {% if sections.projects %}
+  <section>
+    <h2>Projects</h2>
+    {% for e in sections.projects %}
+    <div class="entry">
+      <div class="row"><strong>{{ e.name | md }}</strong><span class="date">{{ date_range(e) }}</span></div>
+      {% if e.summary %}<p>{{ e.summary | md }}</p>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% if sections.experience %}
+  <section>
+    <h2>Experience</h2>
+    {% for e in sections.experience %}
+    <div class="entry">
+      <div class="row"><strong>{{ e.position }}, {{ e.company | md }}</strong><span class="date">{{ date_range(e) }}</span></div>
+      {% if e.highlights %}<ul>{% for h in e.highlights %}<li>{{ h | md }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% if sections.education %}
+  <section>
+    <h2>Education</h2>
+    {% for e in sections.education %}
+    <div class="entry">
+      <div class="row"><strong>{{ e.degree }} {{ e.area }}, {{ e.institution | md }}</strong><span class="date">{{ date_range(e) }}</span></div>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% for key in ["service", "awards"] %}
+  {% if sections[key] %}
+  <section>
+    <h2>{{ key | capitalize }}</h2>
+    <ul>{% for b in sections[key] %}<li>{{ b.bullet | md }}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  {% endfor %}
+
+  <footer>Built from cv.yaml on {{ updated }}.</footer>
+</main>
+</body>
+</html>

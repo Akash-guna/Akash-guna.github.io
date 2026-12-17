@@ -1,0 +1,42 @@
+name: Update papers
+
+on:
+  schedule:
+    - cron: "0 13 * * 1" # Mondays, 8 AM New York (winter time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: pip install "ruamel.yaml>=0.18,<0.20"
+
+      - name: Look for new papers
+        run: python scripts/update_papers.py
+
+      # Opens (or updates) one pull request with the new entries.
+      # Needs Settings > Actions > General > "Allow GitHub Actions to create
+      # and approve pull requests" turned on.
+      - name: Open a pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/new-papers
+          commit-message: "Add new papers found on Semantic Scholar and arXiv"
+          title: "New papers for your resume and site"
+          body: |
+            The weekly paper check found papers that aren't in `cv.yaml` yet.
+            Check the authors, venue and date, then merge to rebuild your resume and site.
+            If a paper isn't yours, close this and add its title to `ignore_titles` in `papers.yaml`.
+          add-paths: cv.yaml
+          delete-branch: true
