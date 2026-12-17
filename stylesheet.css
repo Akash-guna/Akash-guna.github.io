@@ -237,6 +237,40 @@ h2 {
   background-color: var(--highlight-bg);
 }
 
+h3 {
+  margin: 0;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.topic {
+  margin-bottom: 26px;
+}
+
+.topic > h3,
+.more-works > summary {
+  padding: 0 16px;
+}
+
+.more-works > summary {
+  width: fit-content;
+  color: var(--accent);
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.more-works > summary::before {
+  content: 'Show ';
+}
+
+.more-works[open] > summary::before {
+  content: 'Hide ';
+}
+
+.more-works > summary:hover {
+  color: var(--accent-hover);
+}
+
 .papers {
   display: flex;
   flex-direction: column;

@@ -48,7 +48,9 @@
         </p>
       </section>
 
-      <section class="papers">
+      <section class="topic">
+      <h3>World Models</h3>
+      <div class="papers">
       <article class="paper highlighted">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-distill_wm" aria-label="Expand figure: Distillation Between Varying World Model Architectures">
@@ -64,24 +66,6 @@
           <div class="paper-authors"><strong>Akash Guna R. T.</strong></div>
           <div class="paper-venue">Research project, 2026</div>
           <p class="paper-desc">Can a large world model teach physics to a small one with a different architecture, using nothing but generated video? Fine-tuning a 679M robot world model with 4,000 videos from Cosmos-Predict2.5 (2B) cuts the arm's drift energy by 89% and scene motion by 11% when the robot is told to hold still. Adding 128K more windows of real video does neither.</p>
-        </div>
-      </article>
-      <article class="paper highlighted">
-        <figure class="paper-media">
-          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-nextlora" aria-label="Expand figure: NextLORA: Compressing Pretrained LLMs into Belief States">
-            <img src="images/nextlora.jpg" alt="Guesses drift off the path before NextLORA and stay closer to it afterwards" width="160" height="160">
-          </button>
-          <div class="zoom" id="fig-nextlora">
-            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="703" data-poster="images/nextlora_full.jpg" src="images/nextlora_full.mp4"></video></div>
-            <figcaption>Speculative decoding before and after NextLORA. A small drafter guesses the next words, and one pass of the model checks them. After NextLORA the hidden states are easier to predict, so more guesses are accepted. The latent space and sentence are schematic, and the numbers are measured.</figcaption>
-          </div>
-        </figure>
-        <div class="paper-info">
-          <a href="https://github.com/Akash-guna/NextLORA" class="papertitle">NextLORA: Compressing Pretrained LLMs into Belief States</a>
-          <div class="paper-authors"><strong>Akash Guna R. T.</strong></div>
-          <div class="paper-venue">Research project, 2026</div>
-          <div class="paper-links"><a href="https://github.com/Akash-guna/NextLORA">code</a></div>
-          <p class="paper-desc">Adding next-latent prediction to a pretrained 1.7B LLM through LoRA makes its hidden states easier to predict: 47% lower next-state error for under 10% higher perplexity. Self-speculative decoding then accepts 86% more draft tokens per step.</p>
         </div>
       </article>
       <article class="paper highlighted">
@@ -102,22 +86,28 @@
           <p class="paper-desc">A world model trained in simulation plans mid-range paths for a ground robot zero-shot, while a classical MPPI controller handles the short range. At a controlled site, its trajectory error is 28% lower than for A*, but the advantage does not carry over to the field.</p>
         </div>
       </article>
-      <article class="paper">
+      </div>
+      </section>
+
+      <section class="topic">
+      <h3>Transformer Learning</h3>
+      <div class="papers">
+      <article class="paper highlighted">
         <figure class="paper-media">
-          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-fieldjepa" aria-label="Expand figure: FieldJEPA: Physical Field Representation Learning">
-            <img src="images/fieldjepa.jpg" alt="Four physical fields of an active matter simulation, with one masked" width="160" height="160">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-nextlora" aria-label="Expand figure: NextLORA: Compressing Pretrained LLMs into Belief States">
+            <img src="images/nextlora.jpg" alt="Guesses drift off the path before NextLORA and stay closer to it afterwards" width="160" height="160">
           </button>
-          <div class="zoom" id="fig-fieldjepa">
-            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="779" data-poster="images/fieldjepa_full.jpg" src="images/fieldjepa_full.mp4"></video></div>
-            <figcaption>One physical field is hidden at a time, and the model must predict the representation of the next frames with every field visible.</figcaption>
+          <div class="zoom" id="fig-nextlora">
+            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="703" data-poster="images/nextlora_full.jpg" src="images/nextlora_full.mp4"></video></div>
+            <figcaption>Speculative decoding before and after NextLORA. A small drafter guesses the next words, and one pass of the model checks them. After NextLORA the hidden states are easier to predict, so more guesses are accepted. The latent space and sentence are schematic, and the numbers are measured.</figcaption>
           </div>
         </figure>
         <div class="paper-info">
-          <a href="https://github.com/Akash-guna/FieldJEPA" class="papertitle">FieldJEPA: Physical Field Representation Learning</a>
-          <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">Kishlay Kumar</span>, <span class="author">Shashaank Ravichandran</span></div>
+          <a href="https://github.com/Akash-guna/NextLORA" class="papertitle">NextLORA: Compressing Pretrained LLMs into Belief States</a>
+          <div class="paper-authors"><strong>Akash Guna R. T.</strong></div>
           <div class="paper-venue">Research project, 2026</div>
-          <div class="paper-links"><a href="https://github.com/Akash-guna/FieldJEPA">code</a> / <a href="https://github.com/Akash-guna/FieldJEPA/blob/main/Report.pdf">report</a></div>
-          <p class="paper-desc">Masking whole physical fields (velocity, orientation, strain) in PDE simulations forces a video JEPA to infer the missing physics. Average kNN error on the physical parameters drops to 0.42, against 0.77 for an EMA V-JEPA and 0.99 for the JEPA baseline.</p>
+          <div class="paper-links"><a href="https://github.com/Akash-guna/NextLORA">code</a></div>
+          <p class="paper-desc">Adding next-latent prediction to a pretrained 1.7B LLM through LoRA makes its hidden states easier to predict: 47% lower next-state error for under 10% higher perplexity. Self-speculative decoding then accepts 86% more draft tokens per step.</p>
         </div>
       </article>
       <article class="paper">
@@ -138,6 +128,12 @@
           <p class="paper-desc">Not every neuron needs the same depth. Using second-order information from the loss to choose where a vision transformer grows gives 2.5% higher ImageNet-100 accuracy with 10% fewer parameters than conventional scaling.</p>
         </div>
       </article>
+      </div>
+      </section>
+
+      <section class="topic">
+      <h3>Interpretability</h3>
+      <div class="papers">
       <article class="paper">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-cgan" aria-label="Expand figure: Interpreting CNN Predictions Using Conditional Generative Adversarial Networks">
@@ -174,6 +170,30 @@
           <p class="paper-desc">Training a CNN together with a small weighting network produces maps of the image regions it relies on. The same framework explains classification, facial landmark detection, and image captioning.</p>
         </div>
       </article>
+      </div>
+      </section>
+
+      <details class="topic more-works">
+      <summary>other works</summary>
+      <div class="papers">
+      <article class="paper">
+        <figure class="paper-media">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-fieldjepa" aria-label="Expand figure: FieldJEPA: Physical Field Representation Learning">
+            <img src="images/fieldjepa.jpg" alt="Four physical fields of an active matter simulation, with one masked" width="160" height="160">
+          </button>
+          <div class="zoom" id="fig-fieldjepa">
+            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="779" data-poster="images/fieldjepa_full.jpg" src="images/fieldjepa_full.mp4"></video></div>
+            <figcaption>One physical field is hidden at a time, and the model must predict the representation of the next frames with every field visible.</figcaption>
+          </div>
+        </figure>
+        <div class="paper-info">
+          <a href="https://github.com/Akash-guna/FieldJEPA" class="papertitle">FieldJEPA: Physical Field Representation Learning</a>
+          <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">Kishlay Kumar</span>, <span class="author">Shashaank Ravichandran</span></div>
+          <div class="paper-venue">Research project, 2026</div>
+          <div class="paper-links"><a href="https://github.com/Akash-guna/FieldJEPA">code</a> / <a href="https://github.com/Akash-guna/FieldJEPA/blob/main/Report.pdf">report</a></div>
+          <p class="paper-desc">Masking whole physical fields (velocity, orientation, strain) in PDE simulations forces a video JEPA to infer the missing physics. Average kNN error on the physical parameters drops to 0.42, against 0.77 for an EMA V-JEPA and 0.99 for the JEPA baseline.</p>
+        </div>
+      </article>
       <article class="paper">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-unet_xception" aria-label="Expand figure: U-Net Xception: A Two-Stage Segmentation-Classification Model for COVID Detection from Lung CT Scan Images">
@@ -192,7 +212,8 @@
           <p class="paper-desc">A U-Net segments lesions in lung CT scans, and an Xception network uses them to detect COVID.</p>
         </div>
       </article>
-      </section>
+      </div>
+      </details>
 
       <section class="section-header">
         <h2>Miscellanea</h2>
@@ -229,6 +250,7 @@
           </div>
         </div>
         <div class="misc-links">
+          <div><a href="https://link.springer.com/chapter/10.1007/978-981-19-2821-5_29">Best Paper Award, ICICC 2022</a></div>
           <div><a href="https://drive.google.com/file/d/1ASNUsDUmj6ksDH76s-MmohB3tdFHaJdv/view?usp=sharing">3rd Place, Smart City Hackathon 2021, Honeywell and BCIC</a></div>
           <div><a href="https://drive.google.com/file/d/1mZpkaK4IKj7Vh_D22xQkqG3nI_TZOVCj/view?usp=sharing">2nd Place, Anokha Math Maneuver Algorithms Contest 2020</a></div>
         </div>
