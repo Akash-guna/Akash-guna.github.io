@@ -252,6 +252,60 @@ h3 {
   padding: 0 16px;
 }
 
+.by-status,
+.status-view > .topic {
+  display: none;
+}
+
+.status-view > .by-status {
+  display: block;
+}
+
+.research-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.switch[hidden] {
+  display: none;
+}
+
+/* The track is a pill; its knob is a radial gradient that slides across. */
+.switch::after {
+  content: '';
+  width: 36px;
+  height: 20px;
+  border-radius: 10px;
+  background: radial-gradient(circle, #fff 7px, transparent 7.5px) -8px 0 / 36px 20px no-repeat #8a8a8a;
+  transition: background-position 0.25s, background-color 0.25s;
+}
+
+.switch[aria-checked='true']::after {
+  background-color: var(--accent);
+  background-position: 8px 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .switch::after {
+    transition: none;
+  }
+}
+
 .more-works > summary {
   width: fit-content;
   color: var(--accent);

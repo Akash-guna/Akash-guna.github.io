@@ -42,16 +42,20 @@
       </header>
 
       <section class="section-header">
-        <h2>Research</h2>
+        <div class="research-title">
+          <h2>Research</h2>
+          <button type="button" class="switch" id="status-switch" role="switch" aria-checked="false" hidden>Group publications</button>
+        </div>
         <p>
           I'm interested in world models, representation learning, interpretability, and model compression. Recent work is <span class="highlight">highlighted</span>. <span class="zoom-tip"></span> *&nbsp;denotes&nbsp;equal&nbsp;contribution.
         </p>
       </section>
 
+      <div id="works">
       <section class="topic">
       <h3>World Models</h3>
       <div class="papers">
-      <article class="paper highlighted">
+      <article data-status="unpublished" class="paper highlighted">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-distill_wm" aria-label="Expand figure: Distillation Between Varying World Model Architectures">
             <video autoplay muted loop playsinline width="160" height="160" poster="images/distill_pick.jpg" src="images/distill_pick.mp4"></video>
@@ -68,7 +72,7 @@
           <p class="paper-desc">Can a large world model teach physics to a small one through generated video alone? A few thousand imagined videos make the small model steadier when told to hold still. Far more real video does not.</p>
         </div>
       </article>
-      <article class="paper highlighted">
+      <article data-status="published" class="paper highlighted">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-wm_nav" aria-label="Expand figure: Simulated Imagination to Real-World Decisions: World Models for Robot Navigation">
             <video autoplay muted loop playsinline width="160" height="160" poster="images/nav_run.jpg" src="images/nav_run.mp4"></video>
@@ -86,7 +90,7 @@
           <p class="paper-desc">A world model trained in simulation plans paths for a real ground robot. At a controlled site it stays closer to the reference path than A*, but that advantage disappears in the field.</p>
         </div>
       </article>
-      <article class="paper">
+      <article data-status="unpublished" class="paper">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-fieldjepa" aria-label="Expand figure: FieldJEPA: Physical Field Representation Learning">
             <img src="images/fieldjepa.jpg" alt="Four physical fields of an active matter simulation, with one masked" width="160" height="160">
@@ -110,7 +114,7 @@
       <section class="topic">
       <h3>Transformer Learning</h3>
       <div class="papers">
-      <article class="paper highlighted">
+      <article data-status="unpublished" class="paper highlighted">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-nextlora" aria-label="Expand figure: NextLORA: Compressing Pretrained LLMs into Belief States">
             <img src="images/nextlora.jpg" alt="Guesses drift off the path before NextLORA and stay closer to it afterwards" width="160" height="160">
@@ -128,7 +132,7 @@
           <p class="paper-desc">Teaching a pretrained LLM to predict its own next hidden state, through LoRA, lets speculative decoding accept more draft tokens, at some cost in perplexity.</p>
         </div>
       </article>
-      <article class="paper">
+      <article data-status="published" class="paper">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-depth" aria-label="Expand figure: Beyond Uniform Scaling: Exploring Depth Heterogeneity in Neural Architectures">
             <img src="images/depth_arch.jpg" alt="Selected layers of a transformer joined by new neurons, outlined in orange" width="160" height="160">
@@ -152,7 +156,7 @@
       <section class="topic">
       <h3>Interpretability</h3>
       <div class="papers">
-      <article class="paper">
+      <article data-status="published" class="paper">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-cgan" aria-label="Expand figure: Interpreting CNN Predictions Using Conditional Generative Adversarial Networks">
             <img src="images/cgan_animals.jpg" alt="Photos of two cats above the GAN's explanations, which light up the cats" width="160" height="160">
@@ -170,7 +174,7 @@
           <p class="paper-desc">A conditional GAN learns to explain what a CNN looks at, even for datasets and networks it never saw in training.</p>
         </div>
       </article>
-      <article class="paper">
+      <article data-status="published" class="paper">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-antehoc" aria-label="Expand figure: Ante-Hoc Generation of Task-Agnostic Interpretation Maps">
             <img src="images/antehoc_before_after.jpg" alt="Photos of a horse and a sheep above the regions the CNN uses to recognize them" width="160" height="160">
@@ -194,7 +198,7 @@
       <details class="topic more-works">
       <summary>other works</summary>
       <div class="papers">
-      <article class="paper">
+      <article data-status="published" class="paper">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-unet_xception" aria-label="Expand figure: U-Net Xception: A Two-Stage Segmentation-Classification Model for COVID Detection from Lung CT Scan Images">
             <img src="images/unet_xception.jpg" alt="Lung CT scan with the regions predicted by the U-Net outlined" width="160" height="160">
@@ -214,6 +218,17 @@
       </article>
       </div>
       </details>
+
+      <section class="topic by-status" data-group="published">
+      <h3>Published Research</h3>
+      <div class="papers"></div>
+      </section>
+
+      <section class="topic by-status" data-group="unpublished">
+      <h3>Research Projects</h3>
+      <div class="papers"></div>
+      </section>
+      </div>
 
       <section class="section-header">
         <h2>Miscellanea</h2>
@@ -350,6 +365,50 @@
         document.addEventListener('keydown', function(event) { if (event.key === 'Escape') close(); });
         document.addEventListener('click', function(event) { if (current && !current.querySelector('.paper-media').contains(event.target)) close(); });
         window.addEventListener('resize', close);
+
+        // Switch between grouping by topic and by publication status. Each paper
+        // moves in the page, then slides from where it was to where it is now.
+        var works = document.getElementById('works');
+        var toggle = document.getElementById('status-switch');
+        var cards = Array.from(works.querySelectorAll('.paper'));
+        var homes = cards.map(function(card) { return card.parentNode; });
+        var below = Array.from(document.querySelectorAll('#works ~ *'));
+        toggle.hidden = false;
+
+        function shown(element) {
+          var details = element.closest('details');
+          return element.getClientRects().length > 0 && (!details || details.open);
+        }
+
+        toggle.addEventListener('click', function() {
+          var byStatus = toggle.getAttribute('aria-checked') !== 'true';
+          var movers = cards.concat(below);
+          close();
+          var before = movers.map(function(element) { return shown(element) ? element.getBoundingClientRect() : null; });
+          movers.forEach(function(element) { element.getAnimations().forEach(function(animation) { animation.cancel(); }); });
+
+          toggle.setAttribute('aria-checked', String(byStatus));
+          works.classList.toggle('status-view', byStatus);
+          cards.forEach(function(card, i) {
+            var group = works.querySelector('[data-group="' + card.dataset.status + '"] .papers');
+            (byStatus ? group : homes[i]).appendChild(card);
+            var video = card.querySelector('.thumb video');
+            if (video && !calm) video.play().catch(function() {});
+          });
+          if (calm) return;
+
+          movers.forEach(function(element, i) {
+            if (!shown(element)) return;
+            var after = element.getBoundingClientRect();
+            var from = before[i]
+              ? {transform: 'translateY(' + (before[i].top - after.top) + 'px)'}
+              : {opacity: 0, transform: 'scale(0.96)'};
+            element.animate([from, {opacity: 1, transform: 'none'}], {duration: 650, easing: 'cubic-bezier(0.3, 0, 0.1, 1)'});
+          });
+          works.querySelectorAll('h3, summary').forEach(function(title) {
+            title.animate([{opacity: 0}, {opacity: 0, offset: 0.4}, {opacity: 1}], {duration: 750});
+          });
+        });
       })();
     </script>
   </body>
