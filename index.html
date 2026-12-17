@@ -86,6 +86,24 @@
           <p class="paper-desc">A world model trained in simulation plans mid-range paths for a ground robot zero-shot, while a classical MPPI controller handles the short range. At a controlled site, its trajectory error is 28% lower than for A*, but the advantage does not carry over to the field.</p>
         </div>
       </article>
+      <article class="paper">
+        <figure class="paper-media">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-fieldjepa" aria-label="Expand figure: FieldJEPA: Physical Field Representation Learning">
+            <img src="images/fieldjepa.jpg" alt="Four physical fields of an active matter simulation, with one masked" width="160" height="160">
+          </button>
+          <div class="zoom" id="fig-fieldjepa">
+            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="779" data-poster="images/fieldjepa_full.jpg" src="images/fieldjepa_full.mp4"></video></div>
+            <figcaption>One physical field is hidden at a time, and the model must predict the representation of the next frames with every field visible.</figcaption>
+          </div>
+        </figure>
+        <div class="paper-info">
+          <a href="https://github.com/Akash-guna/FieldJEPA" class="papertitle">FieldJEPA: Physical Field Representation Learning</a>
+          <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">Kishlay Kumar</span>, <span class="author">Shashaank Ravichandran</span></div>
+          <div class="paper-venue">Research project, 2026</div>
+          <div class="paper-links"><a href="https://github.com/Akash-guna/FieldJEPA">code</a> / <a href="https://github.com/Akash-guna/FieldJEPA/blob/main/Report.pdf">report</a></div>
+          <p class="paper-desc">Masking whole physical fields (velocity, orientation, strain) in PDE simulations forces a video JEPA to infer the missing physics. Average kNN error on the physical parameters drops to 0.42, against 0.77 for an EMA V-JEPA and 0.99 for the JEPA baseline.</p>
+        </div>
+      </article>
       </div>
       </section>
 
@@ -176,24 +194,6 @@
       <details class="topic more-works">
       <summary>other works</summary>
       <div class="papers">
-      <article class="paper">
-        <figure class="paper-media">
-          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-fieldjepa" aria-label="Expand figure: FieldJEPA: Physical Field Representation Learning">
-            <img src="images/fieldjepa.jpg" alt="Four physical fields of an active matter simulation, with one masked" width="160" height="160">
-          </button>
-          <div class="zoom" id="fig-fieldjepa">
-            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="779" data-poster="images/fieldjepa_full.jpg" src="images/fieldjepa_full.mp4"></video></div>
-            <figcaption>One physical field is hidden at a time, and the model must predict the representation of the next frames with every field visible.</figcaption>
-          </div>
-        </figure>
-        <div class="paper-info">
-          <a href="https://github.com/Akash-guna/FieldJEPA" class="papertitle">FieldJEPA: Physical Field Representation Learning</a>
-          <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">Kishlay Kumar</span>, <span class="author">Shashaank Ravichandran</span></div>
-          <div class="paper-venue">Research project, 2026</div>
-          <div class="paper-links"><a href="https://github.com/Akash-guna/FieldJEPA">code</a> / <a href="https://github.com/Akash-guna/FieldJEPA/blob/main/Report.pdf">report</a></div>
-          <p class="paper-desc">Masking whole physical fields (velocity, orientation, strain) in PDE simulations forces a video JEPA to infer the missing physics. Average kNN error on the physical parameters drops to 0.42, against 0.77 for an EMA V-JEPA and 0.99 for the JEPA baseline.</p>
-        </div>
-      </article>
       <article class="paper">
         <figure class="paper-media">
           <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-unet_xception" aria-label="Expand figure: U-Net Xception: A Two-Stage Segmentation-Classification Model for COVID Detection from Lung CT Scan Images">
