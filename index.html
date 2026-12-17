@@ -65,7 +65,7 @@
           <span class="papertitle">Distillation Between Varying World Model Architectures</span>
           <div class="paper-authors"><strong>Akash Guna R. T.</strong></div>
           <div class="paper-venue">Research project, 2026</div>
-          <p class="paper-desc">Can a large world model teach physics to a small one with a different architecture, using nothing but generated video? Fine-tuning a 679M robot world model with 4,000 videos from Cosmos-Predict2.5 (2B) cuts the arm's drift energy by 89% and scene motion by 11% when the robot is told to hold still. Adding 128K more windows of real video does neither.</p>
+          <p class="paper-desc">Can a large world model teach physics to a small one through generated video alone? A few thousand imagined videos make the small model steadier when told to hold still. Far more real video does not.</p>
         </div>
       </article>
       <article class="paper highlighted">
@@ -83,7 +83,7 @@
           <div class="paper-authors"><span class="author">Long Quang</span>, <strong>Akash Guna R. T.</strong>, <span class="author">Athul Radhakrishnan</span>, <span class="author">Deepanshu Mody</span>, <span class="author">Bradley Woosley</span>, <span class="author">Kiana Bronder</span>, <span class="author">Benjamin Dossett</span>, <span class="author">Carlos Nieto</span>, <span class="author">Giuseppe Loianno</span></div>
           <div class="paper-venue"><a href="https://sim2real2field-corl26.github.io/">Sim-to-Real-to-Field Workshop</a>, <em>CoRL</em>, 2026 (non-archival)</div>
           <div class="paper-links"><a href="https://arplaboratory.github.io/WMPlanners/">project page</a> / <a href="https://www.alphaxiv.org/abs/2611.world-models-robot-navigation">paper</a> / <a href="https://github.com/arplaboratory/WMPlanners">code</a></div>
-          <p class="paper-desc">A world model trained in simulation plans mid-range paths for a ground robot zero-shot, while a classical MPPI controller handles the short range. At a controlled site, its trajectory error is 28% lower than for A*, but the advantage does not carry over to the field.</p>
+          <p class="paper-desc">A world model trained in simulation plans paths for a real ground robot. At a controlled site it stays closer to the reference path than A*, but that advantage disappears in the field.</p>
         </div>
       </article>
       <article class="paper">
@@ -101,7 +101,7 @@
           <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">Kishlay Kumar</span>, <span class="author">Shashaank Ravichandran</span></div>
           <div class="paper-venue">Research project, 2026</div>
           <div class="paper-links"><a href="https://github.com/Akash-guna/FieldJEPA">code</a> / <a href="https://github.com/Akash-guna/FieldJEPA/blob/main/Report.pdf">report</a></div>
-          <p class="paper-desc">Masking whole physical fields (velocity, orientation, strain) in PDE simulations forces a video JEPA to infer the missing physics. Average kNN error on the physical parameters drops to 0.42, against 0.77 for an EMA V-JEPA and 0.99 for the JEPA baseline.</p>
+          <p class="paper-desc">Hiding whole physical fields, such as velocity or strain, pushes a video JEPA to learn how they depend on each other.</p>
         </div>
       </article>
       </div>
@@ -125,7 +125,7 @@
           <div class="paper-authors"><strong>Akash Guna R. T.</strong></div>
           <div class="paper-venue">Research project, 2026</div>
           <div class="paper-links"><a href="https://github.com/Akash-guna/NextLORA">code</a></div>
-          <p class="paper-desc">Adding next-latent prediction to a pretrained 1.7B LLM through LoRA makes its hidden states easier to predict: 47% lower next-state error for under 10% higher perplexity. Self-speculative decoding then accepts 86% more draft tokens per step.</p>
+          <p class="paper-desc">Teaching a pretrained LLM to predict its own next hidden state, through LoRA, lets speculative decoding accept more draft tokens, at some cost in perplexity.</p>
         </div>
       </article>
       <article class="paper">
@@ -143,7 +143,7 @@
           <div class="paper-authors"><strong>Akash Guna R. T.</strong>*, <span class="author">Arnav Chavan*</span>, <span class="author">Deepak Gupta</span></div>
           <div class="paper-venue"><em>ICLR</em> Tiny Papers Track, 2024 &nbsp;<span class="award">(Present Paper, &lt; 20% acceptance)</span></div>
           <div class="paper-links"><a href="https://openreview.net/forum?id=mURVIdmojf">OpenReview</a> / <a href="https://arxiv.org/abs/2402.12418">arXiv</a> / <a href="https://github.com/Akash-guna/GrowingNN">code</a></div>
-          <p class="paper-desc">Not every neuron needs the same depth. Using second-order information from the loss to choose where a vision transformer grows gives 2.5% higher ImageNet-100 accuracy with 10% fewer parameters than conventional scaling.</p>
+          <p class="paper-desc">Not every neuron needs the same depth. Growing a vision transformer only where training is stuck beats scaling it uniformly, with fewer parameters.</p>
         </div>
       </article>
       </div>
@@ -167,7 +167,7 @@
           <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">O. K. Sikha</span>, <span class="author">Raul Benitez</span></div>
           <div class="paper-venue"><em>Knowledge-Based Systems</em>, 302, 2024</div>
           <div class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S0950705124009742">paper</a> / <a href="https://arxiv.org/abs/2301.08067">arXiv</a> / <a href="https://github.com/Akash-guna/Explain-CNN-With-GANS">code</a></div>
-          <p class="paper-desc">A conditional GAN learns to explain a CNN's predictions from a summary of how the network processes the image, and generalizes across datasets and architectures.</p>
+          <p class="paper-desc">A conditional GAN learns to explain what a CNN looks at, even for datasets and networks it never saw in training.</p>
         </div>
       </article>
       <article class="paper">
@@ -185,7 +185,7 @@
           <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">Raul Benitez</span>, <span class="author">O. K. Sikha</span></div>
           <div class="paper-venue"><em>CVPR</em> Workshops (XAI4CV), 2023</div>
           <div class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2023W/XAI4CV/papers/T._Ante-Hoc_Generation_of_Task-Agnostic_Interpretation_Maps_CVPRW_2023_paper.pdf">paper</a></div>
-          <p class="paper-desc">Training a CNN together with a small weighting network produces maps of the image regions it relies on. The same framework explains classification, facial landmark detection, and image captioning.</p>
+          <p class="paper-desc">A small network trained alongside a CNN shows which parts of an image the CNN relies on, for tasks from classification to captioning.</p>
         </div>
       </article>
       </div>
@@ -209,7 +209,7 @@
           <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">K. Rahul</span>, <span class="author">O. K. Sikha</span></div>
           <div class="paper-venue"><em>ICICC</em>, 2022 &nbsp;<span class="award">(Best Paper Award)</span></div>
           <div class="paper-links"><a href="https://link.springer.com/chapter/10.1007/978-981-19-2821-5_29">paper</a> / <a href="https://github.com/Akash-guna/XceptionUNET-Segmentation-based-COVID-Detector">code</a></div>
-          <p class="paper-desc">A U-Net segments lesions in lung CT scans, and an Xception network uses them to detect COVID.</p>
+          <p class="paper-desc">A U-Net finds lesions in lung CT scans, and an Xception network uses them to detect COVID.</p>
         </div>
       </article>
       </div>
