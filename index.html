@@ -1,44 +1,268 @@
-<html>
-<body onload="lar()">
-    <script src="code-js.js"></script>
-    <script src="event-js.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
-        <script>
-           new WOW().init()
-        </script>
-    <link rel="stylesheet" href="code-css.css">
-    <link rel="stylesheet" href="event-css.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
-    <div class="nav">
-        <img src="anokha.png" style="width: 80px;height: 80px;margin-left:3%;">
-        <h2 class="logo" style="margin-left:2%;">Anokha</h2>
-        <ul class="nav-place" style="margin-right: 5%;">
-        <li> <a href="Home.html" class="navbutton"><span id="sp1" onmouseover="add_a(this,'fadeIn') " onmouseout="remove_a(this,'fadeIn')">Home</span></a></li>
-        <li> <a href="About.html" class="navbutton"><span id="sp2" onmouseover="add_a(this,'fadeIn')" onmouseout="remove_a(this,'fadeIn')">About</span></a></li>
-        <li> <a href="https://akash-guna.github.io/" class="navbutton"><span id="sp2" onmouseover="add_a(this,'fadeIn')" onmouseout="remove_a(this,'fadeIn')">Events</span></a></li>
-        <li> <a href="Contacts.html" class="navbutton"><span id="sp2" onmouseover="add_a(this,'fadeIn')" onmouseout="remove_a(this,'fadeIn')">Contacts</span></a></li>
-        </ul>
-        
-    </div>
-    <div style="background-color:#041D2E;height:1500px;position:relative;z-index:0">
-        <h class="Head" style="position: absolute;left:43%;top:-15.0%;font-size: 64px;">Events</h>
-        <div style="position: absolute;top:0%;left:0%;width:100%;height: 720px;"> 
-            <img src="c.jpg" class="img wow slideInLeft fast" style="left:27.5%;top:30%;">
-            <img src="tech.jpg" class="img wow slideInRight fast"style="right:27.5%;top:50%;animation-name: slideInRight;animation-delay: 250ms;">
-            <img src="assem.jpg" class="img wow slideInLeft fast"style="left:27.5%;top:70%;animation-name: slideInLeft;animation-delay: 500ms;">
-            <a href="code.html"><div class="mask wow slideInLeft fast" style="left:27.5%;top:30%;"><p id="c-p">Code Wars</p></div></a>
-            <a href="Techfair.html"><div class="mask wow slideInRight fast" style="right:27.5%;top:50%;animation-name:slideInRight;animation-delay: 250ms;"><p id="t-p"style="left:35%;">Tech Fair</p></div></a>
-            <a href="Assembly.html"><div class="mask wow slideInLeft fast" style="left:27.5%;top:70%;animation-name: slideInLeft;animation-delay: 500ms;"><p id="m-p"style="left:18.5%;">Machine Assembly</p></div>
-            
-            <img src="mun.jpg" class="img wow slideInRight fast"style="right:27.5%;top:110%;animation-name: slideInRight;animation-delay: 250ms;">
-            <img src="anwara.jpg" class="img wow slideInLeft fast"style="left:27.5%;top:130%;animation-name: slideInLeft;animation-delay: 500ms;">
-            <img src="epic.jpg" class="img wow slideInRight fast" style="right:27.5%;top:150%;">
-            <a href="Techfair.html"><div class="mask wow slideInRight fast" style="right:27.5%;top:110%;animation-name:slideInRight;animation-delay: 250ms;"><p style="left:35%;">Vidhan</p></div></a>
-            <a href="Assembly.html"><div class="mask wow slideInLeft fast" style="left:27.5%;top:130%;animation-name: slideInLeft;animation-delay: 500ms;"><p style="left:35%;">Anwara</p></div>
-            <a href="code.html"><div class="mask wow slideInRight fast" style="right:27.5%;top:150%;"><p style="left:35%">Epictures</p></div></a>    
-            
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Akash Guna</title>
+    <meta name="author" content="Akash Guna Royar Thangavelu">
+    <meta name="description" content="Akash Guna Royar Thangavelu is a master's student in computer science at NYU Courant working on world models, representation learning, and model compression.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Akash Guna">
+    <meta property="og:description" content="Akash Guna Royar Thangavelu is a master's student in computer science at NYU Courant working on world models, representation learning, and model compression.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/favicon/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
 
-        </div> 
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Akash Guna Royar Thangavelu</h1>
+          <p>
+            I'm a master's student in computer science at <a href="https://cs.nyu.edu/">NYU Courant</a>, graduating in May 2027. I work on world models: what they learn about the physical world, how to pass that knowledge to smaller models, and how to plan with them on real robots.
+          </p>
+          <p>
+            Before NYU, I was a research engineer at <a href="https://github.com/nyunAI">Nyun AI</a> in Bangalore, where I built <a href="https://github.com/nyunAI/nyuntam">Nyuntam Vision</a>, an open-source library for compressing vision models, and quantized the vision encoder of a VLM to INT8. I did my bachelor's at <a href="https://www.amrita.edu/">Amrita Vishwa Vidyapeetham</a>, where I worked on explaining the predictions of CNNs.
+          </p>
+          <p class="bio-links">
+            <a href="mailto:akash.guna.r@nyu.edu">Email</a> &nbsp;/&nbsp;
+            <a href="data/AkashGuna-CV.pdf">CV</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/akash-guna-r-t/">LinkedIn</a> &nbsp;/&nbsp;
+            <a href="https://github.com/Akash-guna">GitHub</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <img src="images/avatar.svg" alt="Cartoon avatar of Akash Guna" width="400" height="400">
+        </div>
+      </header>
 
-</body>
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          I'm interested in world models, representation learning, interpretability, and model compression. Recent work is <span class="highlight">highlighted</span>. *&nbsp;denotes&nbsp;equal&nbsp;contribution.
+        </p>
+      </section>
+
+      <section class="papers">
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/distill_wm.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/distill_wm.jpg" alt="A small robot world model told to hold still, before and after distillation" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">Distillation Between Varying World Model Architectures</span>
+          <div class="paper-authors"><strong>Akash Guna R. T.</strong></div>
+          <div class="paper-venue">Research project, 2026</div>
+          <p class="paper-desc">Can a large world model teach physics to a small one with a different architecture, using nothing but generated video? Fine-tuning a 679M robot world model with 4,000 videos from Cosmos-Predict2.5 (2B) cuts the arm's drift energy by 89% and scene motion by 11% when the robot is told to hold still. Adding 128K more windows of real video does neither.</p>
+        </div>
+      </article>
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/nextlora.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/nextlora.jpg" alt="Schematic loss landscape comparing training from scratch with starting at a pretrained minimum" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://github.com/Akash-guna/NextLORA" class="papertitle">NextLORA: Compressing Pretrained LLMs into Belief States</a>
+          <div class="paper-authors"><strong>Akash Guna R. T.</strong></div>
+          <div class="paper-venue">Research project, 2026</div>
+          <div class="paper-links"><a href="https://github.com/Akash-guna/NextLORA">code</a></div>
+          <p class="paper-desc">Adding next-latent prediction to a pretrained 1.7B LLM through LoRA makes its hidden states easier to predict: 47% lower next-state error for under 10% higher perplexity. Self-speculative decoding then accepts 86% more draft tokens per step.</p>
+        </div>
+      </article>
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/wm_nav.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/wm_nav.jpg" alt="Paths planned by the world model in the forest and at a building site" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://arplaboratory.github.io/WMPlanners/" class="papertitle">Simulated Imagination to Real-World Decisions: World Models for Robot Navigation</a>
+          <div class="paper-authors"><span class="author">Long Quang</span>, <strong>Akash Guna R. T.</strong>, <span class="author">Athul Radhakrishnan</span>, <span class="author">Deepanshu Mody</span>, <span class="author">Bradley Woosley</span>, <span class="author">Kiana Bronder</span>, <span class="author">Benjamin Dossett</span>, <span class="author">Carlos Nieto</span>, <span class="author">Giuseppe Loianno</span></div>
+          <div class="paper-venue"><a href="https://sim2real2field-corl26.github.io/">Sim-to-Real-to-Field Workshop</a>, <em>CoRL</em>, 2026 (non-archival)</div>
+          <div class="paper-links"><a href="https://arplaboratory.github.io/WMPlanners/">project page</a> / <a href="https://www.alphaxiv.org/abs/2611.world-models-robot-navigation">paper</a> / <a href="https://github.com/arplaboratory/WMPlanners">code</a></div>
+          <p class="paper-desc">A world model trained in simulation plans mid-range paths for a physical robot zero-shot, while a classical MPPI controller handles the short range. At a controlled site, its trajectory error is 28% lower than for A*, but the advantage does not carry over to the field.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <img src="images/fieldjepa_b.jpg" alt="" width="160" height="160">
+            </div>
+            <img src="images/fieldjepa_a.jpg" alt="t-SNE of FieldJEPA embeddings of active matter simulations" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://github.com/Akash-guna/FieldJEPA" class="papertitle">FieldJEPA: Physical Field Representation Learning</a>
+          <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">Kishlay Kumar</span>, <span class="author">Shashaank Ravichandran</span></div>
+          <div class="paper-venue">Research project, 2026</div>
+          <div class="paper-links"><a href="https://github.com/Akash-guna/FieldJEPA">code</a> / <a href="https://github.com/Akash-guna/FieldJEPA/blob/main/Report.pdf">report</a></div>
+          <p class="paper-desc">Masking whole physical fields (velocity, orientation, strain) in PDE simulations forces a video JEPA to infer the missing physics. Average kNN error on the physical parameters drops to 0.42, against 0.77 for an EMA V-JEPA and 0.99 for the JEPA baseline.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <img src="images/depth_after.jpg" alt="" width="160" height="160">
+            </div>
+            <img src="images/depth_before.jpg" alt="Beyond Uniform Scaling: Exploring Depth Heterogeneity in Neural Architectures" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://openreview.net/forum?id=mURVIdmojf" class="papertitle">Beyond Uniform Scaling: Exploring Depth Heterogeneity in Neural Architectures</a>
+          <div class="paper-authors"><strong>Akash Guna R. T.</strong>*, <span class="author">Arnav Chavan*</span>, <span class="author">Deepak Gupta</span></div>
+          <div class="paper-venue"><em>ICLR</em> Tiny Papers Track, 2024 &nbsp;<span class="award">(Present Paper, &lt; 20% acceptance)</span></div>
+          <div class="paper-links"><a href="https://openreview.net/forum?id=mURVIdmojf">OpenReview</a> / <a href="https://arxiv.org/abs/2402.12418">arXiv</a> / <a href="https://github.com/Akash-guna/GrowingNN">code</a></div>
+          <p class="paper-desc">Not every neuron needs the same depth. Using second-order information from the loss to choose where a vision transformer grows gives 2.5% higher ImageNet-100 accuracy with 10% fewer parameters than conventional scaling.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <img src="images/cgan_after.jpg" alt="" width="160" height="160">
+            </div>
+            <img src="images/cgan_before.jpg" alt="Interpreting CNN Predictions Using Conditional Generative Adversarial Networks" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://www.sciencedirect.com/science/article/pii/S0950705124009742" class="papertitle">Interpreting CNN Predictions Using Conditional Generative Adversarial Networks</a>
+          <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">O. K. Sikha</span>, <span class="author">Raul Benitez</span></div>
+          <div class="paper-venue"><em>Knowledge-Based Systems</em>, 302, 2024</div>
+          <div class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S0950705124009742">paper</a> / <a href="https://github.com/Akash-guna/Explain-CNN-With-GANS">code</a></div>
+          <p class="paper-desc">A conditional GAN learns to explain a CNN's predictions from a summary of how the network processes the image, and generalizes across datasets and architectures.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <img src="images/antehoc_after.jpg" alt="" width="160" height="160">
+            </div>
+            <img src="images/antehoc_before.jpg" alt="Ante-Hoc Generation of Task-Agnostic Interpretation Maps" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://openaccess.thecvf.com/content/CVPR2023W/XAI4CV/html/T._Ante-Hoc_Generation_of_Task-Agnostic_Interpretation_Maps_CVPRW_2023_paper.html" class="papertitle">Ante-Hoc Generation of Task-Agnostic Interpretation Maps</a>
+          <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">Raul Benitez</span>, <span class="author">O. K. Sikha</span></div>
+          <div class="paper-venue"><em>CVPR</em> Workshops (XAI4CV), 2023</div>
+          <div class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2023W/XAI4CV/papers/T._Ante-Hoc_Generation_of_Task-Agnostic_Interpretation_Maps_CVPRW_2023_paper.pdf">paper</a></div>
+          <p class="paper-desc">Training a CNN together with a small weighting network produces maps of the image regions it relies on. The same framework explains classification, facial landmark detection, and image captioning.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/unet_xception.png" alt="Schematic of a U-Net feeding an Xception classifier" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://link.springer.com/chapter/10.1007/978-981-19-2821-5_29" class="papertitle">U-Net Xception: A Two-Stage Segmentation-Classification Model for COVID Detection from Lung CT Scan Images</a>
+          <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">K. Rahul</span>, <span class="author">O. K. Sikha</span></div>
+          <div class="paper-venue"><em>ICICC</em>, 2022 &nbsp;<span class="award">(Best Paper Award)</span></div>
+          <div class="paper-links"><a href="https://link.springer.com/chapter/10.1007/978-981-19-2821-5_29">paper</a> / <a href="https://github.com/Akash-guna/XceptionUNET-Segmentation-based-COVID-Detector">code</a></div>
+          <p class="paper-desc">A U-Net segments lesions in lung CT scans, and an Xception network uses them to detect COVID.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Miscellanea</h2>
+      </section>
+
+      <section class="misc">
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #fcb97d;">
+            <h2>Open Source</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div><a href="https://github.com/nyunAI/nyuntam">Nyuntam Vision</a>: quantization, pruning, and distillation for vision models such as YOLOv8, YOLOX, and RTMDet-Ins, chained with one command. Part of Nyuntam (500+ GitHub stars).</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #aaba9e;">
+            <h2>Academic Service</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div><a href="https://bmvc2024.org/people/reviewers/">Outstanding Reviewer, BMVC 2024</a></div>
+          <div>Reviewer, NeurIPS 2025 (Datasets &amp; Benchmarks), 2026</div>
+          <div>Reviewer, ICLR 2025, 2026</div>
+          <div>Reviewer, BMVC 2024, 2025</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #edd892;">
+            <h2>Awards</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div><a href="https://drive.google.com/file/d/1ASNUsDUmj6ksDH76s-MmohB3tdFHaJdv/view?usp=sharing">3rd Place, Smart City Hackathon 2021, Honeywell and BCIC</a></div>
+          <div><a href="https://drive.google.com/file/d/1mZpkaK4IKj7Vh_D22xQkqG3nI_TZOVCj/view?usp=sharing">2nd Place, Anokha Math Maneuver Algorithms Contest 2020</a></div>
+        </div>
+      </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          This website is built from <a href="https://jonbarron.info/">Jon Barron</a>'s <a href="https://github.com/jonbarron/jonbarron_website">source code</a>.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll('.paper').forEach(function(card) {
+        var thumb = card.querySelector('.one');
+        if (!thumb) return;
+        var video = thumb.querySelector('.two video');
+        if (video && window.matchMedia('(hover: hover)').matches) {
+          card.addEventListener('mouseenter', function() { video.play().catch(function() {}); });
+          card.addEventListener('mouseleave', function() { video.pause(); });
+        }
+        var moved = false;
+        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
+        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
+        thumb.addEventListener('touchend', function() {
+          if (moved) return;
+          var active = !card.classList.contains('hover-active');
+          document.querySelectorAll('.paper.hover-active').forEach(function(other) {
+            other.classList.remove('hover-active');
+            var ov = other.querySelector('.two video');
+            if (ov) ov.pause();
+          });
+          if (active) {
+            card.classList.add('hover-active');
+            if (video) video.play().catch(function() {});
+          }
+        }, {passive: true});
+      });
+    </script>
+  </body>
 </html>

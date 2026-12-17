@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45 50 710 710" width="800" height="800" role="img" aria-label="Cartoon avatar of Akash Guna">
+  <defs>
+    <clipPath id="face"><path d="M240 340C232 440 240 520 276 582C308 634 354 660 400 660C446 660 492 634 524 582C560 520 568 440 560 340C552 236 482 190 400 190C318 190 248 236 240 340Z"/></clipPath>
+  </defs>
+
+  <!-- background -->
+  <rect width="800" height="800" fill="#c8b5d1"/>
+
+  <!-- neck and shirt -->
+  <path d="M290 560V700C330 770 470 770 510 700V560Z" fill="#85543a"/>
+  <path d="M40 800C56 712 150 672 288 642C326 728 474 728 512 642C650 672 744 712 760 800Z" fill="#f0c443"/>
+  <path d="M288 642C326 728 474 728 512 642L536 648C496 756 304 756 264 648Z" fill="#dba92c"/>
+  <path d="M184 800C180 768 174 750 162 732M616 800C620 768 626 750 638 732" stroke="#dba92c" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- head, tilted as in the photo -->
+  <g transform="rotate(-8 400 560)">
+    <!-- hair behind -->
+    <path d="M244 474C214 474 198 456 192 434C186 442 174 444 162 438C174 428 178 410 175 394C167 400 155 399 146 391C162 380 164 358 168 338C159 341 149 338 142 330C163 316 164 288 182 258C175 259 167 255 162 248C190 238 204 196 246 168C286 128 348 106 404 108C418 92 446 84 470 92C458 98 452 106 451 114C500 116 536 134 558 156C574 146 594 148 608 160C594 161 586 168 583 176C610 196 625 220 631 246C647 246 661 256 667 271C653 266 644 269 640 276C650 304 650 326 646 348C660 354 668 368 667 385C657 374 648 372 642 377C640 402 632 420 622 436C632 448 632 464 623 478C618 465 610 459 603 459C600 484 588 500 566 504C575 492 572 480 558 472Z" fill="#17161d"/>
+    <path d="M606 206C628 204 642 210 650 222M632 306C652 304 664 312 670 324" stroke="#17161d" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+    <!-- ears -->
+    <path d="M246 400C214 386 202 422 214 454C222 480 242 490 256 480Z" fill="#9c6546"/>
+    <path d="M554 400C586 386 598 422 586 454C578 480 558 490 544 480Z" fill="#9c6546"/>
+    <path d="M234 424C222 424 222 448 236 460M566 424C578 424 578 448 564 460" stroke="#7a4a32" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+    <!-- face -->
+    <path d="M240 340C232 440 240 520 276 582C308 634 354 660 400 660C446 660 492 634 524 582C560 520 568 440 560 340C552 236 482 190 400 190C318 190 248 236 240 340Z" fill="#a96f4d"/>
+    <g clip-path="url(#face)">
+      <!-- beard along the jaw, chin left bare -->
+      <path d="M230 420C246 436 252 470 260 504C270 544 290 576 318 600C342 622 368 634 400 634C432 634 458 622 482 600C510 576 530 544 540 504C548 470 554 436 570 420V680H230Z" fill="#2b2224"/>
+      <path d="M230 420C250 440 262 476 272 508C284 546 304 574 330 594C352 612 376 620 400 620C424 620 448 612 470 594C496 574 516 546 528 508C538 476 550 440 570 420V680H230Z" fill="#2b2224" opacity=".4"/>
+      <ellipse cx="300" cy="496" rx="36" ry="22" fill="#bd7a5c" opacity=".7"/>
+      <ellipse cx="500" cy="496" rx="36" ry="22" fill="#bd7a5c" opacity=".7"/>
+      <!-- hair shadow on the forehead -->
+      <path d="M230 200H570V372C548 334 524 314 490 304C430 356 330 378 240 392Z" fill="#8c5639" opacity=".5"/>
+    </g>
+
+    <!-- smile -->
+    <path d="M334 540C368 566 432 566 466 540C450 578 428 586 400 586C372 586 350 578 334 540Z" fill="#b5655a"/>
+    <path d="M318 530C352 568 448 568 482 530" stroke="#5a2522" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M310 534C312 526 318 522 326 522M490 534C488 526 482 522 474 522" stroke="#7a4a32" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+    <!-- moustache -->
+    <path d="M400 508C374 500 340 506 314 530C344 520 374 522 400 520C426 522 456 520 486 530C460 506 426 500 400 508Z" fill="#2b2224" opacity=".88"/>
+
+    <!-- nose -->
+    <path d="M382 414C374 444 358 460 362 476C368 492 388 486 400 490C412 486 432 492 438 476C442 460 426 444 418 414Z" fill="#b77d59"/>
+    <path d="M362 474C368 490 386 484 400 489C414 484 432 490 438 474" stroke="#7a4a32" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- eyes -->
+    <ellipse cx="318" cy="412" rx="24" ry="17" fill="#fff"/><circle cx="321" cy="411" r="14.500" fill="#2b1a14"/><circle cx="327" cy="405" r="5" fill="#fff"/>
+    <ellipse cx="482" cy="412" rx="24" ry="17" fill="#fff"/><circle cx="479" cy="411" r="14.500" fill="#2b1a14"/><circle cx="485" cy="405" r="5" fill="#fff"/>
+    <path d="M290 410C300 386 338 384 346 408M454 408C462 384 500 386 510 410" stroke="#1d1518" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+    <!-- glasses -->
+    <path d="M256 392L222 402M544 392L578 402" stroke="#d8342c" stroke-width="15" stroke-linecap="round"/>
+    <g fill="#fff" fill-opacity=".12" stroke="#16151b" stroke-width="12" stroke-linejoin="round">
+      <path d="M256 376C284 366 348 366 374 376C380 400 376 432 362 446C338 456 290 456 270 446C256 430 252 400 256 376Z"/>
+      <path d="M544 376C516 366 452 366 426 376C420 400 424 432 438 446C462 456 510 456 530 446C544 430 548 400 544 376Z"/>
+      <path d="M374 388C388 378 412 378 426 388" fill="none"/>
+    </g>
+    <path d="M276 434L300 386M440 434L464 386" stroke="#fff" stroke-width="7" opacity=".35" stroke-linecap="round"/>
+
+    <!-- eyebrows -->
+    <path d="M270 354C296 338 334 338 358 350M442 350C466 338 504 338 530 354" stroke="#1b171c" stroke-width="14" fill="none" stroke-linecap="round"/>
+
+    <!-- fringe, swept from the right parting to the left -->
+    <path d="M522 306C480 270 462 264 446 258C434 298 388 332 330 344C318 352 306 358 292 360C296 355 296 352 293 350C266 360 246 382 232 418C196 376 190 300 222 248C248 186 330 146 412 150C504 148 578 194 590 270C604 318 596 376 572 404C566 356 550 326 522 306Z" fill="#22212b"/>
+    <path d="M446 258C450 244 448 228 440 214" stroke="#17161d" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+    <!-- highlights -->
+    <g stroke="#4a4a5f" stroke-width="7" fill="none" stroke-linecap="round">
+      <path d="M232 288C244 262 258 258 272 234C290 206 330 190 378 186"/>
+      <path d="M254 322C286 318 300 298 334 290C366 280 390 254 402 226"/>
+      <path d="M284 262C306 250 312 232 344 222"/>
+      <path d="M466 188C496 188 512 206 534 216C552 226 562 246 566 270"/>
+      <path d="M486 226C506 230 514 246 534 258"/>
+    </g>
+  </g>
+</svg>
