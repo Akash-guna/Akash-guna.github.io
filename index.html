@@ -44,22 +44,21 @@
       <section class="section-header">
         <h2>Research</h2>
         <p>
-          I'm interested in world models, representation learning, interpretability, and model compression. Recent work is <span class="highlight">highlighted</span>. *&nbsp;denotes&nbsp;equal&nbsp;contribution.
+          I'm interested in world models, representation learning, interpretability, and model compression. Recent work is <span class="highlight">highlighted</span>. <span class="zoom-tip"></span> *&nbsp;denotes&nbsp;equal&nbsp;contribution.
         </p>
       </section>
 
       <section class="papers">
       <article class="paper highlighted">
-        <div class="paper-media">
-          <div class="one">
-            <div class="two">
-              <video muted loop playsinline preload="none">
-                <source src="images/distill_wm.mp4" type="video/mp4">
-              </video>
-            </div>
-            <img src="images/distill_wm.jpg" alt="A small robot world model told to hold still, before and after distillation" width="160" height="160">
+        <figure class="paper-media">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-distill_wm" aria-label="Expand figure: Distillation Between Varying World Model Architectures">
+            <img src="images/distill_wm.jpg" alt="A small world model told to hold still melts a cabinet door; changed pixels are highlighted" width="160" height="160">
+          </button>
+          <div class="zoom" id="fig-distill_wm">
+            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="807" data-poster="images/distill_wm_full.jpg" src="images/distill_wm_full.mp4"></video></div>
+            <figcaption>Cosmos-Predict2.5 imagines 4,000 videos, and the small model learns from them. Told to hold still, the original small model melts the cabinet door (highlighted). The distilled one keeps it in place. This clip was selected for clarity.</figcaption>
           </div>
-        </div>
+        </figure>
         <div class="paper-info">
           <span class="papertitle">Distillation Between Varying World Model Architectures</span>
           <div class="paper-authors"><strong>Akash Guna R. T.</strong></div>
@@ -68,16 +67,15 @@
         </div>
       </article>
       <article class="paper highlighted">
-        <div class="paper-media">
-          <div class="one">
-            <div class="two">
-              <video muted loop playsinline preload="none">
-                <source src="images/nextlora.mp4" type="video/mp4">
-              </video>
-            </div>
-            <img src="images/nextlora.jpg" alt="Schematic loss landscape comparing training from scratch with starting at a pretrained minimum" width="160" height="160">
+        <figure class="paper-media">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-nextlora" aria-label="Expand figure: NextLORA: Compressing Pretrained LLMs into Belief States">
+            <img src="images/nextlora.jpg" alt="Guesses drift off the path before NextLORA and stay closer to it afterwards" width="160" height="160">
+          </button>
+          <div class="zoom" id="fig-nextlora">
+            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="703" data-poster="images/nextlora_full.jpg" src="images/nextlora_full.mp4"></video></div>
+            <figcaption>Speculative decoding before and after NextLORA. A small drafter guesses the next words, and one pass of the model checks them. After NextLORA the hidden states are easier to predict, so more guesses are accepted. The latent space and sentence are schematic, and the numbers are measured.</figcaption>
           </div>
-        </div>
+        </figure>
         <div class="paper-info">
           <a href="https://github.com/Akash-guna/NextLORA" class="papertitle">NextLORA: Compressing Pretrained LLMs into Belief States</a>
           <div class="paper-authors"><strong>Akash Guna R. T.</strong></div>
@@ -87,16 +85,15 @@
         </div>
       </article>
       <article class="paper highlighted">
-        <div class="paper-media">
-          <div class="one">
-            <div class="two">
-              <video muted loop playsinline preload="none">
-                <source src="images/wm_nav.mp4" type="video/mp4">
-              </video>
-            </div>
-            <img src="images/wm_nav.jpg" alt="Paths planned by the world model in the forest and at a building site" width="160" height="160">
+        <figure class="paper-media">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-wm_nav" aria-label="Expand figure: Simulated Imagination to Real-World Decisions: World Models for Robot Navigation">
+            <img src="images/wm_nav.jpg" alt="A trail seen by the robot camera, half photo and half visual features" width="160" height="160">
+          </button>
+          <div class="zoom" id="fig-wm_nav">
+            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="907" data-poster="images/wm_nav_full.jpg" src="images/wm_nav_full.mp4"></video></div>
+            <figcaption>The world model turns camera and odometry into a latent state, imagines where candidate actions lead, and picks the path that best reaches the waypoint. A classical MPPI controller then drives it. The map is the start of a run at the building site.</figcaption>
           </div>
-        </div>
+        </figure>
         <div class="paper-info">
           <a href="https://arplaboratory.github.io/WMPlanners/" class="papertitle">Simulated Imagination to Real-World Decisions: World Models for Robot Navigation</a>
           <div class="paper-authors"><span class="author">Long Quang</span>, <strong>Akash Guna R. T.</strong>, <span class="author">Athul Radhakrishnan</span>, <span class="author">Deepanshu Mody</span>, <span class="author">Bradley Woosley</span>, <span class="author">Kiana Bronder</span>, <span class="author">Benjamin Dossett</span>, <span class="author">Carlos Nieto</span>, <span class="author">Giuseppe Loianno</span></div>
@@ -106,14 +103,15 @@
         </div>
       </article>
       <article class="paper">
-        <div class="paper-media">
-          <div class="one">
-            <div class="two">
-              <img src="images/fieldjepa_b.jpg" alt="" width="160" height="160">
-            </div>
-            <img src="images/fieldjepa_a.jpg" alt="t-SNE of FieldJEPA embeddings of active matter simulations" width="160" height="160">
+        <figure class="paper-media">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-fieldjepa" aria-label="Expand figure: FieldJEPA: Physical Field Representation Learning">
+            <img src="images/fieldjepa.jpg" alt="Four physical fields of an active matter simulation, with one masked" width="160" height="160">
+          </button>
+          <div class="zoom" id="fig-fieldjepa">
+            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="779" data-poster="images/fieldjepa_full.jpg" src="images/fieldjepa_full.mp4"></video></div>
+            <figcaption>One physical field is hidden at a time, and the model must predict the representation of the next frames with every field visible.</figcaption>
           </div>
-        </div>
+        </figure>
         <div class="paper-info">
           <a href="https://github.com/Akash-guna/FieldJEPA" class="papertitle">FieldJEPA: Physical Field Representation Learning</a>
           <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">Kishlay Kumar</span>, <span class="author">Shashaank Ravichandran</span></div>
@@ -123,14 +121,15 @@
         </div>
       </article>
       <article class="paper">
-        <div class="paper-media">
-          <div class="one">
-            <div class="two">
-              <img src="images/depth_after.jpg" alt="" width="160" height="160">
-            </div>
-            <img src="images/depth_before.jpg" alt="Beyond Uniform Scaling: Exploring Depth Heterogeneity in Neural Architectures" width="160" height="160">
+        <figure class="paper-media">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-depth" aria-label="Expand figure: Beyond Uniform Scaling: Exploring Depth Heterogeneity in Neural Architectures">
+            <img src="images/depth.jpg" alt="New neurons, in orange, attached to a few selected neurons of a transformer block" width="160" height="160">
+          </button>
+          <div class="zoom" id="fig-depth">
+            <div class="zoom-media"><video muted loop playsinline preload="none" width="1920" height="832" data-poster="images/depth_full.jpg" src="images/depth_full.mp4"></video></div>
+            <figcaption>Instead of making every layer bigger, the network grows new neurons only where training is stuck.</figcaption>
           </div>
-        </div>
+        </figure>
         <div class="paper-info">
           <a href="https://openreview.net/forum?id=mURVIdmojf" class="papertitle">Beyond Uniform Scaling: Exploring Depth Heterogeneity in Neural Architectures</a>
           <div class="paper-authors"><strong>Akash Guna R. T.</strong>*, <span class="author">Arnav Chavan*</span>, <span class="author">Deepak Gupta</span></div>
@@ -140,14 +139,15 @@
         </div>
       </article>
       <article class="paper">
-        <div class="paper-media">
-          <div class="one">
-            <div class="two">
-              <img src="images/cgan_after.jpg" alt="" width="160" height="160">
-            </div>
-            <img src="images/cgan_before.jpg" alt="Interpreting CNN Predictions Using Conditional Generative Adversarial Networks" width="160" height="160">
+        <figure class="paper-media">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-cgan" aria-label="Expand figure: Interpreting CNN Predictions Using Conditional Generative Adversarial Networks">
+            <img src="images/cgan.jpg" alt="Food photos and the interpretation maps generated for them" width="160" height="160">
+          </button>
+          <div class="zoom" id="fig-cgan">
+            <div class="zoom-media"><img data-src="images/cgan_full.jpg" alt="" width="1920" height="992"></div>
+            <figcaption>The GAN's explanations closely follow Grad-CAM on food images.</figcaption>
           </div>
-        </div>
+        </figure>
         <div class="paper-info">
           <a href="https://www.sciencedirect.com/science/article/pii/S0950705124009742" class="papertitle">Interpreting CNN Predictions Using Conditional Generative Adversarial Networks</a>
           <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">O. K. Sikha</span>, <span class="author">Raul Benitez</span></div>
@@ -157,14 +157,15 @@
         </div>
       </article>
       <article class="paper">
-        <div class="paper-media">
-          <div class="one">
-            <div class="two">
-              <img src="images/antehoc_after.jpg" alt="" width="160" height="160">
-            </div>
-            <img src="images/antehoc_before.jpg" alt="Ante-Hoc Generation of Task-Agnostic Interpretation Maps" width="160" height="160">
+        <figure class="paper-media">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-antehoc" aria-label="Expand figure: Ante-Hoc Generation of Task-Agnostic Interpretation Maps">
+            <img src="images/antehoc.jpg" alt="The eyes and nose a CNN relies on to recognize a cat" width="160" height="160">
+          </button>
+          <div class="zoom" id="fig-antehoc">
+            <div class="zoom-media"><img data-src="images/antehoc_full.jpg" alt="" width="1920" height="978"></div>
+            <figcaption>The weight network is trained so that the highlighted regions alone give the same prediction as the full image. Weighting every pixel separately gives tighter regions than one weight per attention map.</figcaption>
           </div>
-        </div>
+        </figure>
         <div class="paper-info">
           <a href="https://openaccess.thecvf.com/content/CVPR2023W/XAI4CV/html/T._Ante-Hoc_Generation_of_Task-Agnostic_Interpretation_Maps_CVPRW_2023_paper.html" class="papertitle">Ante-Hoc Generation of Task-Agnostic Interpretation Maps</a>
           <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">Raul Benitez</span>, <span class="author">O. K. Sikha</span></div>
@@ -174,11 +175,15 @@
         </div>
       </article>
       <article class="paper">
-        <div class="paper-media">
-          <div class="one">
-            <img src="images/unet_xception.png" alt="Schematic of a U-Net feeding an Xception classifier" width="160" height="160">
+        <figure class="paper-media">
+          <button type="button" class="thumb" aria-expanded="false" aria-controls="fig-unet_xception" aria-label="Expand figure: U-Net Xception: A Two-Stage Segmentation-Classification Model for COVID Detection from Lung CT Scan Images">
+            <img src="images/unet_xception.jpg" alt="Lung CT scan with the regions predicted by the U-Net outlined" width="160" height="160">
+          </button>
+          <div class="zoom" id="fig-unet_xception">
+            <div class="zoom-media"><img data-src="images/unet_xception_full.jpg" alt="" width="1920" height="846"></div>
+            <figcaption>A U-Net finds the lesions, and Xception classifies the scan from those regions alone.</figcaption>
           </div>
-        </div>
+        </figure>
         <div class="paper-info">
           <a href="https://link.springer.com/chapter/10.1007/978-981-19-2821-5_29" class="papertitle">U-Net Xception: A Two-Stage Segmentation-Classification Model for COVID Detection from Lung CT Scan Images</a>
           <div class="paper-authors"><strong>Akash Guna R. T.</strong>, <span class="author">K. Rahul</span>, <span class="author">O. K. Sikha</span></div>
@@ -233,36 +238,95 @@
       <footer class="site-footer">
         <p>
           This website is built from <a href="https://jonbarron.info/">Jon Barron</a>'s <a href="https://github.com/jonbarron/jonbarron_website">source code</a>.
+          Simulation in the FieldJEPA image from <a href="https://huggingface.co/datasets/polymathic-ai/active_matter">The Well</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
         </p>
       </footer>
     </main>
 
     <script>
-      document.querySelectorAll('.paper').forEach(function(card) {
-        var thumb = card.querySelector('.one');
-        if (!thumb) return;
-        var video = thumb.querySelector('.two video');
-        if (video && window.matchMedia('(hover: hover)').matches) {
-          card.addEventListener('mouseenter', function() { video.play().catch(function() {}); });
-          card.addEventListener('mouseleave', function() { video.pause(); });
+      // Expandable figures: hover (or tap, or press Enter on) a thumbnail to see the full figure.
+      (function() {
+        var canHover = window.matchMedia('(hover: hover)').matches;
+        var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var current = null;
+
+        function load(card) {
+          var media = card.querySelector('.zoom-media').firstElementChild;
+          if (media.dataset.src) { media.src = media.dataset.src; delete media.dataset.src; }
+          if (media.dataset.poster) { media.poster = media.dataset.poster; delete media.dataset.poster; }
+          return media;
         }
-        var moved = false;
-        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
-        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
-        thumb.addEventListener('touchend', function() {
-          if (moved) return;
-          var active = !card.classList.contains('hover-active');
-          document.querySelectorAll('.paper.hover-active').forEach(function(other) {
-            other.classList.remove('hover-active');
-            var ov = other.querySelector('.two video');
-            if (ov) ov.pause();
-          });
-          if (active) {
-            card.classList.add('hover-active');
-            if (video) video.play().catch(function() {});
+
+        // Fit the figure in the window and keep it over its thumbnail.
+        function place(card, media) {
+          var zoom = card.querySelector('.zoom');
+          if (window.innerWidth <= 640) { zoom.style.width = zoom.style.top = ''; return; }
+          var ratio = media.getAttribute('width') / media.getAttribute('height');
+          var width = Math.min(1122, document.documentElement.clientWidth - 32);
+          zoom.style.width = width + 'px';
+          var extra = zoom.offsetHeight - media.offsetHeight;
+          width = Math.min(width, (window.innerHeight - 24 - extra) * ratio + 42);
+          zoom.style.width = Math.max(width, 560) + 'px';
+          var row = card.getBoundingClientRect();
+          var top = row.top + (row.height - zoom.offsetHeight) / 2;
+          top = Math.max(12, Math.min(top, window.innerHeight - zoom.offsetHeight - 12));
+          zoom.style.top = (top - row.top) + 'px';
+        }
+
+        function close() {
+          if (!current) return;
+          var video = current.querySelector('.zoom video');
+          if (video) video.pause();
+          current.classList.remove('open');
+          current.querySelector('.thumb').setAttribute('aria-expanded', 'false');
+          current = null;
+        }
+
+        function open(card) {
+          if (current === card) return;
+          close();
+          current = card;
+          var media = load(card);
+          card.classList.add('open');
+          card.querySelector('.thumb').setAttribute('aria-expanded', 'true');
+          place(card, media);
+          if (media.tagName === 'VIDEO') {
+            if (calm) { media.controls = true; return; }
+            media.currentTime = 0;
+            media.play().catch(function() {});
           }
-        }, {passive: true});
-      });
+        }
+
+        document.querySelectorAll('.paper').forEach(function(card) {
+          var figure = card.querySelector('.paper-media');
+          var thumb = card.querySelector('.thumb');
+          var timer;
+          if (canHover) {
+            thumb.addEventListener('mouseenter', function() {
+              clearTimeout(timer);
+              timer = setTimeout(function() { open(card); }, 120);
+            });
+            figure.addEventListener('mouseenter', function() { if (current === card) clearTimeout(timer); });
+            figure.addEventListener('mouseleave', function() {
+              clearTimeout(timer);
+              timer = setTimeout(function() { if (current === card) close(); }, 120);
+            });
+          }
+          thumb.addEventListener('click', function(event) {
+            if (current !== card) open(card);
+            else if (!canHover || event.detail === 0) close();
+          });
+          if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function(entries, observer) {
+              if (entries[0].isIntersecting) { load(card); observer.disconnect(); }
+            }, {rootMargin: '200px'}).observe(card);
+          }
+        });
+
+        document.addEventListener('keydown', function(event) { if (event.key === 'Escape') close(); });
+        document.addEventListener('click', function(event) { if (current && !current.querySelector('.paper-media').contains(event.target)) close(); });
+        window.addEventListener('resize', close);
+      })();
     </script>
   </body>
 </html>
